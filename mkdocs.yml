@@ -44,7 +44,11 @@ markdown_extensions:
   - toc:
       permalink: true
   - pymdownx.details
-  - pymdownx.superfences
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
   - pymdownx.highlight
   - pymdownx.inlinehilite
   - pymdownx.tasklist:
@@ -73,3 +77,7 @@ nav:
       - Foundry 구조와 에이전트 실행 방식: concepts/foundry-structure-agent-runtime.md
       - Foundry 모델 배포·쿼터·배포 유형: concepts/foundry-model-deployment-quota.md
       - Azure Landing Zone 기초: concepts/azure-landing-zone-basics.md
+  - 명령어 노트:
+      - commands/index.md
+      - Power Apps 관리 모듈: commands/powerapps-admin.md
+      - PAC CLI: commands/pac-cli.md
