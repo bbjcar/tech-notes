@@ -52,6 +52,7 @@
 
 | 날짜 | 분류 | 제목 |
 |---|---|---|
+| 2026-12 | 기술 구현 | [CMR 앱 공유 현황 조회 — `ms app share list`](implementation/cmr-app-share-list.md) |
 | 2026-12 | 명령어 노트 | [Power Apps 관리 모듈·PAC CLI 명령어 노트](commands/index.md) |
 | 2026-11 | 개념 정리 | [Azure Landing Zone 기초 — 구조와 핵심 용어 27개](concepts/azure-landing-zone-basics.md) |
 | 2026-11 | 기술 구현 | [CMR에 조건부 액세스 적용 — 엔터프라이즈 앱 등록](implementation/cmr-conditional-access-enterprise-app.md) |

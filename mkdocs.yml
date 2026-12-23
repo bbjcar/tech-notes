@@ -71,6 +71,7 @@ nav:
       - Default 환경 동결 5단계: implementation/default-environment-freeze.md
       - CMR 배포 흐름과 Git의 역할: implementation/cmr-git-deploy.md
       - Standard → Copilot harness 업그레이드: implementation/copilot-harness-upgrade.md
+      - CMR 앱 공유 현황 조회: implementation/cmr-app-share-list.md
   - 개념 정리:
       - concepts/index.md
       - Microsoft IQ와 Foundry IQ: concepts/microsoft-iq-vs-foundry-iq.md
